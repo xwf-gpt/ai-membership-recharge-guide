@@ -1,9 +1,9 @@
 # 2026 AI 会员充值、续费与到账排查开源指南（ChatGPT / Gemini / Grok）
 
-[![官网指南](https://img.shields.io/badge/Official_Guide-gptaixufei.com-181b20?style=flat-square)](https://gptaixufei.com/?ref=github)
+[![独立指南](https://img.shields.io/badge/Guide-gptaixufei.com-181b20?style=flat-square)](https://gptaixufei.com/?ref=github)
 [![教程专栏](https://img.shields.io/badge/Docs-6%2B_Guides-2858a8?style=flat-square)](https://gptaixufei.com/guides/?ref=github)
 [![安全原则](https://img.shields.io/badge/Security-0%E5%AF%86%E7%A0%81_%7C_0Token-16a34a?style=flat-square)](https://gptaixufei.com/?ref=github#workflow)
-[![自动同步](https://img.shields.io/badge/Auto_Sync-Dev.to_%26_Hashnode-6366f1?style=flat-square)](#自动化一稿三发说明)
+[![稿件管理](https://img.shields.io/badge/Content-Editorial_Review-6366f1?style=flat-square)](#内容发布与审核)
 
 > 本仓库由 **[小雄AI服务（gptaixufei.com）](https://gptaixufei.com/?ref=github)** 维护，专注整理 **ChatGPT Plus / Pro、Google Gemini（Google AI / Google One）与 xAI Grok（The X Subscription / SuperGrok）** 的中文开通流程、续费失败排查与已扣款未到账定位手册。  
 > **合规与安全声明**：本仓库及主站均为独立信息与操作指南，并非 OpenAI、Google 或 xAI 官方站点。任何正规自助或核对流程均**无需交出账号密码、邮箱验证码、浏览器 Cookie 或会话令牌（Session Token）**。
@@ -23,7 +23,7 @@
 
 ---
 
-## 官网界面与实拍预览（4 张实拍图已就绪）
+## 独立站界面与教程预览
 
 ### 1. 小雄AI服务官网首页与三大产品入口
 ![小雄AI服务官网首页实拍](assets/01-homepage-overview.png)
@@ -64,50 +64,32 @@
 
 ## 仓库目录结构
 
-```text
-.
-├── README.md                                          # GitHub 主仓 SEO 入口与总索引
-├── assets/                                            # 4 张官网与教程实拍图（已实拍归档）
-│   ├── 01-homepage-overview.png
-│   ├── 02-chatgpt-guides.png
-│   ├── 03-workflow-safety.png
-│   └── 04-guides-library.png
-├── articles/                                          # 自动同步队列（共 6 篇：5 篇中文 + 1 篇英文）
-│   ├── 01-chatgpt-gemini-grok-recharge-guide.md
-│   ├── 02-ai-subscription-billing-architecture.md
-│   ├── 03-chatgpt-paid-still-free-troubleshooting.md
-│   ├── 04-gemini-recharge-google-account-check.md
-│   ├── 05-grok-supergrok-x-subscription-guide.md
-│   └── 06-en-chatgpt-gemini-grok-billing-guide.md
-├── scripts/
-│   └── sync_to_devto_hashnode.py                      # Dev.to & Hashnode API 自动队列一稿三发脚本
-└── .github/
-    └── workflows/
-        └── auto-sync.yml                              # 每天北京时间 10:00 & 19:30 自动同步 2 篇工作流
-```
+- `README.md`：本仓库导航及内容管理说明。
+- `articles/`：六篇历史稿件（五篇中文、一篇英文）；需重新核实事实、是否已发表及所属平台规则。
+- `assets/`：旧站点界面预览素材；对照最新线上页面确认是否仍适用。
+- `scripts/sync_to_devto_hashnode.py`：历史同步脚本，仅供评估；当前未配置 GitHub 定时工作流，不应直接运行。
+- `01-github-repo/`：原始导入副本，保留作历史归档；不要从这套副本再次分发。
+
+## 内容发布与审核
+
+截至 2026-12-24，本仓库 main 分支没有 GitHub Actions 自动发布工作流，公开 API 未显示执行记录。仓库中 `published: true` 只是旧稿元数据，不构成站外文章已发布的证明。先核实各平台实际账号、草稿及公开 URL，再决定后续更新。
+
+每篇各自核对读者实际问题、当日官方产品资料、平台适用内容规范与所有链接；如采用 AI 辅助，按平台要求明确标识。主站提供公开指南，充值服务为独立商家，不暗示官方合作。只在平台允许且真正与阅读任务相关时提供链接；不批量同步、不为创建反向链接发布低质量内容、不为不同渠道随意指定不等价的 canonical，也不通过变更标题或参数规避审核。旧稿重复、未复核或不符合平台规则时不发布。
+
+| 平台 | 后续处理 |
+| --- | --- |
+| GitHub | 本仓库管理现有稿件及可核实的公开记录，不作为重复发布的队列。 |
+| DEV | 对开发者有实际价值、经人工核实及适当AI标识的技术稿；按 [内容规范](https://dev.to/terms) 和 [AI辅助文章规范](https://dev.to/guidelines-for-ai-assisted-articles-on-dev) 审查；先核查作者账号和已发稿。 |
+| Hashnode | 依据 [行为准则](https://hashnode.com/code-of-conduct) 采用原创、实质性技术内容与人工审阅；不自动或批量发布，也不以SEO操纵为目的。 |
+| Medium | 按 [AI内容政策](https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy) 仅考虑符合规则的实质内容，披露AI使用，不进行自动访问或为推广链接生成文章。 |
+| Substack | 按 [通讯内容规则](https://support.substack.com/hc/en-us/articles/360037455072-Can-I-use-affiliate-links-or-advertising-in-my-emails) 提供真正有读者价值的内容；不建纯广告通讯、不向未经订阅的人群发。 |
+| Notion、Google Sites、Telegraph | 优先维护需要的独立信息页，先核对用户已有资产及平台要求；不新建重复站点或复制相同文章用来引流。 |
+
+链接记录须以实际公开页面核实为准。未知状态保留“待核实”，不要推定已发布或直接重发。各渠道若有合规的来源标记，可供真实访问归因，但不能把标记或浏览量当作成交。不要在此仓库、Issue 或消息中共享 API 密钥、账号凭据、Cookie 或会话令牌。
 
 ---
 
-## 自动化一稿三发说明
-
-本仓库已内置 GitHub Actions 定时任务（`.github/workflows/auto-sync.yml`），默认在每天北京时间 **10:00**（UTC `02:00`）与 **19:30**（UTC `11:30`）各发布 1 篇未发布队列文章（即**每天自动同步 2 篇**），通过官方 API 同步至 **Dev.to** 与 **Hashnode**：
-- 源文在 GitHub 保留 `?ref=github`；
-- 同步至 Dev.to 时脚本自动将主站链接改写为 `?ref=devto`；
-- 同步至 Hashnode 时脚本自动将主站链接改写为 `?ref=hashnode`；
-- 全程保留每篇文章的 `canonical_url` 回流至 `https://gptaixufei.com/` 对应原教程页。
-
-### 快速启用步骤
-
-1. 在 GitHub 仓库的 `Settings -> Secrets and variables -> Actions` 中配置以下密钥：
-   - `DEVTO_API_KEY`：从 Dev.to Settings -> Extensions 获取
-   - `HASHNODE_API_KEY`：从 Hashnode Account Settings -> Developer 获取
-   - `HASHNODE_PUBLICATION_ID`：你的 Hashnode Publication ID
-2. 将更新后的文章放入 `articles/` 目录并推送至 `main` 分支，或等待每天 10:00 / 19:30 定时触发。
-3. 如需手动立即执行，可在 GitHub Actions 页面点击 **Run workflow**。
-
----
-
-## 多平台官方公开文档节点（发布后回填链接）
+## 多平台公开文章记录（核实后填写）
 
 - 官网主站：[小雄AI服务（gptaixufei.com）](https://gptaixufei.com/?ref=github)
 - 全部教程库：[小雄AI服务 · 教程专栏](https://gptaixufei.com/guides/?ref=github)
