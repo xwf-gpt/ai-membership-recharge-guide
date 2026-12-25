@@ -67,7 +67,7 @@
 - `README.md`：本仓库导航及内容管理说明。
 - `articles/`：六篇历史稿件（五篇中文、一篇英文）；需重新核实事实、是否已发表及所属平台规则。
 - `assets/`：旧站点界面预览素材；对照最新线上页面确认是否仍适用。
-- `scripts/sync_to_devto_hashnode.py`：历史同步脚本，仅供评估；当前未配置 GitHub 定时工作流，不应直接运行。
+- `scripts/sync_to_devto_hashnode.py`：已退役的历史同步脚本，直接执行入口已禁用；源码保留供审查。当前未配置 GitHub 定时发布工作流。
 - `01-github-repo/`：原始导入副本，保留作历史归档；不要从这套副本再次分发。
 
 ## 内容发布与审核
@@ -89,17 +89,22 @@
 
 ---
 
-## 多平台公开文章记录（核实后填写）
+## 多平台文章记录
 
-- 官网主站：[小雄AI服务（gptaixufei.com）](https://gptaixufei.com/?ref=github)
-- 全部教程库：[小雄AI服务 · 教程专栏](https://gptaixufei.com/guides/?ref=github)
-- Medium 深度专栏：`[发布 Medium #1 / #2 后在此回填公开 URL]`
-- Dev.to 技术节点：`[发布 Dev.to 后在此回填公开 URL]`
-- Hashnode 技术节点：`[发布 Hashnode 后在此回填公开 URL]`
-- Substack 订阅通讯：`[发布 Substack 后在此回填公开 URL]`
-- Notion 公开知识库：`[发布 Notion 公开页后在此回填公开 URL]`
-- Google Sites 指南站：`[发布 Google Sites 后在此回填公开 URL]`
-- Telegraph 极速版：`[发布 Telegraph 后在此回填公开 URL]`
+截至 2026-12-25，以下为账号发布管理列表中核对过的条目，并非逐页独立访问回执。公开页面可达性仍待逐条核验；其余平台未核实，不能据此认定已发表或直接重发。
+
+- 官网主站：[小雄AI服务（gptaixufei.com）](https://gptaixufei.com/)
+- 全部教程库：[小雄AI服务 · 教程专栏](https://gptaixufei.com/guides/)
+- DEV：[作者主页](https://dev.to/gptaixufei)，后台核对已有 4 篇；逐篇公开地址核验待完成。
+- Hashnode：[作者博客](https://gptaixufei.hashnode.dev/)，后台核对已发表 7 篇，列表中对应的文章链接如下：
+  1. [Gemini 会员充值与 Google 账号核对](https://gptaixufei.hashnode.dev/gemini-recharge-google-one-guide-2026-12-22)
+  2. [ChatGPT 已扣款仍为免费版排查](https://gptaixufei.hashnode.dev/chatgpt-paid-still-free-self-rescue-2026-12-20)
+  3. [ChatGPT Plus 原渠道续费失败排查](https://gptaixufei.hashnode.dev/chatgpt-plus-renewal-failed-troubleshooting-2026-12-19)
+  4. [ChatGPT、Gemini、Grok 订阅渠道与到账对比](https://gptaixufei.hashnode.dev/chatgpt-gemini-grok-recharge-comparison-2026-12-17)
+  5. [ChatGPT 付款渠道与安全边界](https://gptaixufei.hashnode.dev/chatgpt-recharge-without-overseas-card-2026-12-15)
+  6. [ChatGPT Plus / Pro 账号与账单核对](https://gptaixufei.hashnode.dev/chatgpt-plus-pro-recharge-tutorial-2026-12-14)
+  7. [AI 会员订阅架构与账单排错](https://gptaixufei.hashnode.dev/ai-subscription-billing-troubleshooting-guide-2026)
+- Medium、Substack、Notion、Google Sites、Telegraph：账号与历史发布记录均待核实。不设占位链接。
 
 ---
 
