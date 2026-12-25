@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-GitHub 主仓 -> Dev.to & Hashnode 自动一稿三发同步脚本（队列版）
+已退役：GitHub 主仓 -> Dev.to & Hashnode 历史同步脚本（仅供源码审查）
+
+为避免未审稿自动发布，直接执行已禁用；原实现保留，下方历史配置不再适用。
 
 核心能力：
 1. 按文件名顺序扫描 articles/*.md（01-, 02-, 03-...），支持定时队列发布：
@@ -18,6 +20,9 @@ GitHub 主仓 -> Dev.to & Hashnode 自动一稿三发同步脚本（队列版）
 - UPDATE_EXISTING=false    # true 时会同步更新已存在文章
 - DRY_RUN=false            # true 时只打印计划，不实际发请求
 """
+
+if __name__ == "__main__":
+    raise SystemExit("历史发布入口已停用；请核实平台规则及已发表记录，采用独立审核流程。")
 
 import os
 import re
@@ -252,7 +257,3 @@ def main() -> None:
     print(f"共加载 {len(parsed)} 篇队列文章，MAX_POSTS_PER_RUN={MAX_POSTS_PER_RUN}, DRY_RUN={DRY_RUN}")
     sync_devto(parsed)
     sync_hashnode(parsed)
-
-
-if __name__ == "__main__":
-    main()
